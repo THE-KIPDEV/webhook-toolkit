@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "webhook-toolkit": { "command": "npx", "args": ["-y", "webhook-toolkit", "mcp"] }
+  }
+}
